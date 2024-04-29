@@ -33,7 +33,7 @@ To start the Kuma Browser, select `Tools` → `Kuma Browser`
 
 - Only the `New` cards will be repositioned.
 
-### The JPDB API Vocabulary List Tab
+## The JPDB API Vocabulary List Tab
 
 - The `JPDB VocabList` tab allows to create Anki notes from JPDB vocabulary lists using the JPDB API.
   
