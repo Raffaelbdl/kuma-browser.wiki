@@ -1,5 +1,3 @@
-# Kuma Browser
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Raffaelbdl/kuma-browser/assets/67725350/f7ea3552-dc59-489e-9c06-12f117f426a4">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/Raffaelbdl/kuma-browser/assets/67725350/c2a89421-12d8-4f05-b649-38199ab45839">
