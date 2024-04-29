@@ -1,4 +1,3 @@
-## Installation
 The installation process is similar to other Anki plugins and can be accomplished in three steps:
 
 1) Download the latest release's .zip file [here](https://github.com/Raffaelbdl/kuma-browser/releases).
