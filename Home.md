@@ -1,8 +1,8 @@
 # Kuma Browser
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./resources/white.png">
-  <source media="(prefers-color-scheme: light)" srcset="./resources/black.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Raffaelbdl/kuma-browser/assets/67725350/f7ea3552-dc59-489e-9c06-12f117f426a4">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Raffaelbdl/kuma-browser/assets/67725350/c2a89421-12d8-4f05-b649-38199ab45839">
   <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="./resources/black.png" align="right" width="40%">
 </picture>
 
